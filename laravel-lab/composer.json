@@ -1,0 +1,18 @@
+{
+  "name": "may786/laravel-practical-exercises",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "illuminate/collections": "^12.0",
+    "illuminate/validation": "^12.0",
+    "illuminate/translation": "^12.0"
+  },
+  "autoload": {
+    "files": [
+      "src/Exercises.php"
+    ]
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  }
+}

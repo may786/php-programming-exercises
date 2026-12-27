@@ -22,3 +22,13 @@ php tests/run.php
 The CI workflow executes the included tests on pushes and pull requests. See the Actions tab for actual run results. This is an AI-assisted original portfolio demonstration or learning project; it uses synthetic data and does not claim production deployment.
 
 No framework or database dependency; sample finance arithmetic is not accounting advice.
+
+## Laravel component practice
+
+Explore the [Laravel lab](laravel-lab/) for eight standalone Illuminate exercises covering collection transformations, nested request validation, pagination, inventory alerts and order summaries. These use real Laravel components, not a full web app.
+
+```sh
+cd laravel-lab
+composer install
+composer test
+```

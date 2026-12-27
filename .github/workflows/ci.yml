@@ -10,6 +10,10 @@ jobs:
       - uses: shivammathur/setup-php@v2
         with:
           php-version: '8.3'
-          extensions: pdo_sqlite
+          extensions: pdo_sqlite, mbstring
           tools: composer:v2
       - run: php tests/run.php
+      - run: composer install --no-interaction --prefer-dist
+        working-directory: laravel-lab
+      - run: composer test
+        working-directory: laravel-lab
